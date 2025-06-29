@@ -1,8 +1,5 @@
 from fastapi import FastAPI
-from dbHelper import dbHelper
-from post import PostModels
-from user import UserModel
-from base import Base
+from db import *
 app=FastAPI()
 
 @app.on_event("startup")
