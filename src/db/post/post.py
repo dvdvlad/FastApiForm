@@ -1,4 +1,4 @@
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel
 from sqlalchemy import String
 from sqlalchemy.orm import mapped_column, Mapped
 from db.base import Base

@@ -1,9 +1,8 @@
 from .user import UserModel, UserShem
 from sqlalchemy.ext.asyncio import AsyncSession
 
-async def createUser(session:AsyncSession, postArg:UserShem)->UserModel:
-    newUser=UserModel(**postArg.model_dump())
-    print(**postArg.model_dump())
+async def createUser(session:AsyncSession, userArg:UserShem)->UserModel:
+    newUser=UserModel(**userArg.model_dump())
     session.add(newUser)
     await session.commit()
     await session.refresh(newUser)

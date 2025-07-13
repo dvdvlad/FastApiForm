@@ -9,10 +9,10 @@ router=APIRouter(prefix="/post",tags=["Post"])
 
 
 @router.get("/getPost")
-async def getPostView(postId:int,session:AsyncSession = Depends(dbHelper.session_depends)):
+async def getPostView(postId:int,session:AsyncSession = Depends(dbHelper.session_depends)): #type: ignore
     return await getPost(session=session,postID=postId)
 
 @router.post("/")
-async def createPostView(postArg:PostShems,session:AsyncSession = Depends(dbHelper.session_depends)):
+async def createPostView(postArg:PostShems,session:AsyncSession = Depends(dbHelper.session_depends)): #type: ignore
     print("NNresR")
     return await createPost(session=session,postArg=postArg)
