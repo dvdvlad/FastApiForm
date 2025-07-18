@@ -2,7 +2,7 @@ from fastapi import APIRouter
 from fastapi.params import Depends
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from db.user.user import UserShem
+from .user import UserShem
 from db.dbHelper import dbHelper
 from .crud import createUser, getUser
 router=APIRouter(prefix="/user",tags=["User"])

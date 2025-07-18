@@ -2,7 +2,7 @@ from fastapi import APIRouter
 from fastapi.params import Depends
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from db.post.post import PostShems
+from .post import PostShems
 from db.dbHelper import dbHelper
 from .crud import getPost, createPost
 router=APIRouter(prefix="/post",tags=["Post"])

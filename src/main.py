@@ -1,8 +1,7 @@
 from fastapi import FastAPI
-from db import *
-from db.post.crud import createPost
-from db.dbHelper import dbHelper
-from db.post.post import PostShems
+from db import Base, dbHelper
+from user import userRouter
+from post import postRouter
 app=FastAPI()
 app.include_router(postRouter)
 app.include_router(userRouter)
