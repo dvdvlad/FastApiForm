@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <title>Все посты</title>
+    </head>
+    <body>
+        a
+        <div>
+            {% for post in context%}
+            <div>
+                <h1>Название:{{post.tittle}}</h1>
+                <h2>Автор: {{post.owner.name}}</h2>
+                <h3>{{post.content}}</h3>
+            </div>
+            {% endfor %}
+        </div>
+    </body>
+</html>

@@ -1,9 +1,8 @@
-from fastapi import FastAPI, Request
-from starlette.responses import HTMLResponse
+from fastapi import FastAPI
 from db import Base, dbHelper
 from user import userRouter
 from post import postRouter
-from pages import pagesRouter
+from pages import mainPage, pagesRouter
 app=FastAPI()
 app.include_router(postRouter)
 app.include_router(userRouter)
